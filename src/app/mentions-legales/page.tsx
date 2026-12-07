@@ -104,6 +104,12 @@ export default function MentionsLegalesPage() {
                 <p className="text-sm text-slate-600 leading-relaxed pl-12">
                   Le site est hébergé de manière sécurisée par Firebase / Google Cloud Platform (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
                 </p>
+                <p className="text-sm text-slate-600 leading-relaxed pl-12">
+                  Conception et réalisation du site :{" "}
+                  <a href="https://vsw-digital.fr/" className="font-semibold text-slate-800 underline underline-offset-2 hover:text-slate-900">
+                    VSW Digital
+                  </a>
+                </p>
               </div>
 
               {/* 4. Propriété intellectuelle */}
