@@ -253,7 +253,7 @@ export default function SiteFooter() {
             © {new Date().getFullYear()} {SITE_NAME}. Tous droits réservés. Entreprise de rénovation intérieure à Paris.
             <span className="block md:inline md:ml-1">
               Site réalisé par{" "}
-              <a href="https://vsw-digital.fr/" className="underline-offset-2 transition-colors hover:text-slate-900 hover:underline">
+              <a href="https://vsw-digital.fr/" title="VSW Digital, agence web à Paris" className="underline-offset-2 transition-colors hover:text-slate-900 hover:underline">
                 VSW Digital
               </a>
             </span>

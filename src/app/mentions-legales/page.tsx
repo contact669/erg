@@ -106,9 +106,10 @@ export default function MentionsLegalesPage() {
                 </p>
                 <p className="text-sm text-slate-600 leading-relaxed pl-12">
                   Conception et réalisation du site :{" "}
-                  <a href="https://vsw-digital.fr/" className="font-semibold text-slate-800 underline underline-offset-2 hover:text-slate-900">
+                  <a href="https://vsw-digital.fr/etude-de-cas-erg-renovation" className="font-semibold text-slate-800 underline underline-offset-2 hover:text-slate-900">
                     VSW Digital
                   </a>
+                  , 78 avenue des Champs-Élysées, 75008 Paris
                 </p>
               </div>
 
